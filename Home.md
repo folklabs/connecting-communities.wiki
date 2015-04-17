@@ -1,4 +1,7 @@
-[Lambeth Services](https://lambeth-services.herokuapp.com/) Ohana installation.
+## Lambeth Ohana installation
+
+* [Lambeth Services](https://lambeth-services.herokuapp.com/)
+* [Admin interface](https://lambeth-service-api.herokuapp.com/admin)
 
 ## Resources
 
