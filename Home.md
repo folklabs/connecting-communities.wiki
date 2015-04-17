@@ -5,6 +5,8 @@
 
 ## Resources
 
-https://github.com/codeforamerica/ohana-api
-
 http://openreferral.org/
+
+* https://github.com/codeforamerica/ohana-api
+* https://github.com/codeforamerica/OpenReferral
+
