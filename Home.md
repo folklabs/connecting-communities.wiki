@@ -5,8 +5,9 @@
 
 ## Resources
 
-http://openreferral.org/
+http://openreferral.org/ - data specification for health and human services.
 
 * https://github.com/codeforamerica/ohana-api
 * https://github.com/codeforamerica/OpenReferral
 
+http://openeligibility.org/ - a taxonomy for human services.
